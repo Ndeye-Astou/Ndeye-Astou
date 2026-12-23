@@ -1,6 +1,6 @@
 <!--
   Profil GitHub : Ndeye Astou Kébé
-  Positionnement : Développement Web Junior | Data & IA | Digitalisation & Communication Digitale
+  Positionnement : Développement Web | Data & IA | Digitalisation & Communication Digitale
 --><p align="center">
   <img
     src="https://images.unsplash.com/photo-1605379399642-870262d3d051?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80"
@@ -30,7 +30,7 @@
 
 À propos de moi
 
-Je suis Ndeye Astou Kébé, développeuse web, intéressée par la création de sites web, les solutions numériques et la transformation digitale.
+Je suis Ndeye Astou Kébé, développeuse web, intéressée par les solutions numériques et la transformation digitale.
 
 J'associe le développement web à la communication digitale, avec un intérêt particulier pour la Data, le Big Data et l'intelligence artificielle.
 
@@ -76,7 +76,7 @@ Développement web
 
 ---
 
-📂 Projets et réalisations
+ Projets et réalisations
 
 Retrouve ici quelques projets de mon parcours en développement web et en conception de solutions numériques.
 
@@ -88,11 +88,11 @@ Autres réalisations| Sites web et projets d'apprentissage| Selon les projets
 
 🔗 "Explorer tous mes dépôts GitHub" (https://github.com/Ndeye-Astou?tab=repositories)
 
-🌐 "Consulter mon portfolio" (https://ndeye-astou-kebe.netlify.app/)
+ "Consulter mon portfolio" (https://ndeye-astou-kebe.netlify.app/)
 
 ---
 
-📈 Activité GitHub
+ Activité GitHub
 
 <p align="center">
   <img
@@ -102,7 +102,7 @@ Autres réalisations| Sites web et projets d'apprentissage| Selon les projets
   />
 </p>---
 
-🎯 Mon objectif professionnel
+ Mon objectif professionnel
 
 Je souhaite contribuer à des projets qui me permettent de :
 
@@ -116,17 +116,17 @@ Je suis particulièrement intéressée par les opportunités de stage pratique e
 
 ---
 
-🤝 Échangeons
+ Échangeons
 
 Tu as un projet numérique, une opportunité de collaboration ou une proposition de stage ?
 
 N'hésite pas à me contacter.
 
 <p align="center">
-  <a href="mailto:ndeyeastoukebe01@gmail.com">📧 Email</a> ·
-  <a href="https://www.linkedin.com/in/ndeye-astou-k%C3%A9b%C3%A9-75987b374/">💼 LinkedIn</a> ·
-  <a href="https://ndeye-astou-kebe.netlify.app/">🌐 Portfolio</a> ·
-  <a href="https://github.com/Ndeye-Astou">💻 GitHub</a>
+  <a href="mailto:ndeyeastoukebe01@gmail.com"> Email</a> ·
+  <a href="https://www.linkedin.com/in/ndeye-astou-k%C3%A9b%C3%A9-75987b374/"> LinkedIn</a> ·
+  <a href="https://ndeye-astou-kebe.netlify.app/"> Portfolio</a> ·
+  <a href="https://github.com/Ndeye-Astou"> GitHub</a>
 </p>---
 
 <p align="center">
